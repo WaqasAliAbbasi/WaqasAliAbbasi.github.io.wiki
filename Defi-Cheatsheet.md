@@ -28,7 +28,7 @@ A Blockchain is a method of storing a list of entries, which cannot be changed e
 
 # Auto-compounding
 
-# ep32
+# ep32, erc-20 erc-721 erc-1155
 
 # terra
 
