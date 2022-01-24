@@ -2,32 +2,42 @@ There is too much information about cryptography out there. This is a cheatsheet
 
 Questions:
 
-ethereum
+# Blockchain
 
-polygon
+A Blockchain is a method of storing a list of entries, which cannot be changed easily after they are created. This is done by using several concepts from cryptography, including digital signatures and hash functions. Depending on the protocol, changing blocks will require a majority of the peers, or even all the peers, to agree.
 
-matic
+# Bitcoin
 
-cordana
+# Ethereum
 
-solana
+# Polygon
 
-yield farming
+# Matic
 
-difference between binance and uniswap
+# Cordana
 
-chainlink
+# Solana
 
-Sidechain
+# Yield farming
 
-compound
+# Difference between binance and uniswap
 
-Auto-compounding
+# Chainlink
 
-ep32
+# Sidechain
 
-terra
+# Compound
 
-luna
+# Auto-compounding
 
-anchor
+# ep32
+
+# terra
+
+# luna
+
+# anchor
+
+# layer 2
+
+# dapp
