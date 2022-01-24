@@ -1,6 +1,6 @@
 There is too much information about cryptography out there. This is a cheatsheet to summarise everything.
 
-Questions:
+Note: Cannot have more than 100 words for each entry.
 
 # Blockchain
 
